@@ -54,6 +54,14 @@
   line-height: 1.25;
 }
 
+.book-cover {
+  display: block;
+  width: min(100%, 220px);
+  height: 260px;
+  margin: 0 auto 1.25rem;
+  object-fit: contain;
+}
+
 .book-card h3 {
   margin: 0;
   color: #776e62;
