@@ -1,10 +1,16 @@
 import './App.css'
+import Header from './components/header'
+import Booklist from './components/BookList'
+
 
 function App() {
-
   return (
     <>
-      <h1>Opdracht 1 - Books</h1>
+      <Header/>
+      <main className="site-main">
+        <h1>Een goed boek brengt je verder</h1>
+        <Booklist />
+      </main>
     </>
   )
 }
