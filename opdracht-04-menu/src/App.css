@@ -1,42 +1,61 @@
 #root {
-  max-width: 1280px;
+  width: 100%;
+  max-width: 1200px;
   margin: 0 auto;
-  padding: 2rem;
+  padding: 2rem 1.25rem;
+  box-sizing: border-box;
+}
+
+body {
+  display: block;
+  background: #f7f4ef;
+  color: #28251f;
+}
+
+.menu-page h1 {
+  margin: 0 0 2rem;
   text-align: center;
 }
 
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 1.5rem;
 }
 
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.menu-item {
+  overflow: hidden;
+  border-radius: 0.75rem;
+  background: #fff;
+  box-shadow: 0 4px 16px rgb(40 37 31 / 10%);
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
-  }
+.menu-item img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
 }
 
-.card {
-  padding: 2em;
+.menu-item h2,
+.menu-item h3,
+.menu-item p {
+  margin-right: 1rem;
+  margin-left: 1rem;
 }
 
-.read-the-docs {
-  color: #888;
+.menu-item h2 {
+  margin-top: 1rem;
+  margin-bottom: 0.25rem;
+  text-transform: capitalize;
+}
+
+.menu-item h3 {
+  margin-top: 0;
+  color: #9a5b25;
+}
+
+.menu-item p {
+  margin-bottom: 1.25rem;
+  color: #625e57;
 }

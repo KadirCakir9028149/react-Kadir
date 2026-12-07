@@ -1,25 +1,25 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useState } from "react";
 
 const WelcomeMessage = () => {
-      const [message, setMessage] = useState('')
+  const [message, setMessage] = useState("");
 
   useEffect(() => {
-    const currentTime = new Date()
-    const hours = currentTime.getHours()
-    let newMessage = ''
+    const currentTime = new Date();
+    const hours = currentTime.getHours();
+    let newMessage = "";
 
     if (hours < 12) {
-      newMessage = 'Goedemorgen'
+      newMessage = "Goedemorgen";
     } else if (hours < 18) {
-      newMessage = 'Goedemiddag'
+      newMessage = "Goedemiddag";
     } else {
-      newMessage = 'Goedenavond'
+      newMessage = "Goedenavond";
     }
 
-    setMessage(newMessage)
-  }, [])
+    setMessage(newMessage);
+  }, []);
 
-  return <p>{message}</p>
-}
- 
+  return <p>{message}</p>;
+};
+
 export default WelcomeMessage;
