@@ -1,42 +1,139 @@
 #root {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
+  min-height: 100vh;
+}
+
+main {
+  width: min(640px, calc(100% - 32px));
+  margin: 48px auto;
+  padding: clamp(20px, 5vw, 36px);
+  border: 1px solid #d5e5f0;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 12px 36px rgb(22 75 110 / 10%);
+}
+
+h1 {
+  margin: 0 0 28px;
+  color: #1677b8;
+  font-size: clamp(2rem, 6vw, 2.5rem);
+  letter-spacing: -0.04em;
   text-align: center;
 }
 
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 30px;
 }
 
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
+form label {
+  color: #263746;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 11px 12px;
+  border: 1px solid #c9d7e1;
+  border-radius: 8px;
+  background: #fbfdff;
+  color: #17212b;
+  font: inherit;
+}
+
+textarea {
+  min-height: 112px;
+  resize: vertical;
+}
+
+input:focus-visible,
+textarea:focus-visible {
+  border-color: #1687cc;
+  outline: 3px solid rgb(22 135 204 / 18%);
+}
+
+button {
+  align-self: flex-start;
+  margin-top: 4px;
+  padding: 11px 18px;
+  border: 0;
+  border-radius: 999px;
+  background: #1687cc;
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 700;
+  transition: background-color 150ms ease, transform 150ms ease;
+}
+
+button:hover {
+  transform: translateY(-1px);
+  background: #0c6eab;
+}
+
+button:focus-visible {
+  outline: 3px solid #143f60;
+  outline-offset: 3px;
+}
+
+main > h2 {
+  margin: 0 0 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #e3edf4;
+  color: #263746;
+  font-size: 1.2rem;
+}
+
+article {
+  margin-bottom: 12px;
+  padding: 16px;
+  border: 1px solid #e0eaf1;
+  border-radius: 10px;
+  background: #f8fbfd;
+}
+
+article h3 {
+  margin: 0 0 6px;
+  color: #1677b8;
+  font-size: 1rem;
+}
+
+article p {
+  margin: 0;
+  color: #354654;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+main > div > p {
+  margin: 0;
+  padding: 16px;
+  border-radius: 10px;
+  background: #f2f8fc;
+  color: #647887;
+  text-align: center;
+}
+
+@media (max-width: 480px) {
+  main {
+    margin: 20px auto;
   }
-  to {
-    transform: rotate(360deg);
+
+  button {
+    width: 100%;
   }
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
+@media (prefers-reduced-motion: reduce) {
+  button {
+    transition: none;
   }
-}
 
-.card {
-  padding: 2em;
-}
-
-.read-the-docs {
-  color: #888;
+  button:hover {
+    transform: none;
+  }
 }

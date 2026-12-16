@@ -20,7 +20,7 @@ Bouw een eenvoudige Twitter-achtige applicatie waar je berichten kunt plaatsen.
 **Stap 2** – Maak het zelf af (vanaf video 4):
 - Verplaats de `useState` van `CreateMessage` naar `App.jsx`
 - Je krijgt foutmeldingen in `CreateMessage` — dat klopt, want je moet nu props gebruiken om de verplaatste state te ontvangen
-- In `MessageList`: map over de `messages`-array en toon elk bericht in een apart `Message`-component
+- In `MessageList`: map over de `messages`-array en toon elk bericht in een apart `MessageList`-component
 
 **Theorie:**
 - [React - Forms & Input](https://meesterjson.nl/cheat-sheet/pages/react/forms.html)
